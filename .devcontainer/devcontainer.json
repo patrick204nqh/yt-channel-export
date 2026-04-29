@@ -1,0 +1,11 @@
+{
+  "name": "yt-channel-export",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install -r requirements.txt",
+  "postStartCommand": "echo 'Ready. Run: python3 export.py <youtube_channel_url>'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+.env
+.envrc
+.DS_Store
+.claude/settings.local.json
+PLAN.md
+exports/
+__pycache__/
+*.pyc

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 export.py*)",
+      "Bash(python3 scripts/collect.py*)",
+      "Bash(python3 scripts/build_xlsx.py*)",
+      "Bash(python3 -m yt_dlp*)",
+      "Bash(pip install*)",
+      "Bash(pip3 install*)"
+    ]
+  }
+}
